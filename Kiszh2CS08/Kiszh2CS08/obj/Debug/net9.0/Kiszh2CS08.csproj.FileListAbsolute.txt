@@ -1,0 +1,15 @@
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\bin\Debug\net9.0\Kiszh2CS08.exe
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\bin\Debug\net9.0\players.json
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\bin\Debug\net9.0\Kiszh2CS08.deps.json
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\bin\Debug\net9.0\Kiszh2CS08.runtimeconfig.json
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\bin\Debug\net9.0\Kiszh2CS08.dll
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\bin\Debug\net9.0\Kiszh2CS08.pdb
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\obj\Debug\net9.0\Kiszh2CS08.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\obj\Debug\net9.0\Kiszh2CS08.AssemblyInfoInputs.cache
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\obj\Debug\net9.0\Kiszh2CS08.AssemblyInfo.cs
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\obj\Debug\net9.0\Kiszh2CS08.csproj.CoreCompileInputs.cache
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\obj\Debug\net9.0\Kiszh2CS08.dll
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\obj\Debug\net9.0\refint\Kiszh2CS08.dll
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\obj\Debug\net9.0\Kiszh2CS08.pdb
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\obj\Debug\net9.0\Kiszh2CS08.genruntimeconfig.cache
+C:\Users\norto\OneDrive\Asztali gép\Asztali gép\halprog\ZH\Kiszh2CS08\Kiszh2CS08\obj\Debug\net9.0\ref\Kiszh2CS08.dll

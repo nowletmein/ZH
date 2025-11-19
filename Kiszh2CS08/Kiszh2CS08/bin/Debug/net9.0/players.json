@@ -1,0 +1,697 @@
+[
+    {
+        "Name": "Liam Anderson",
+        "Age": 28,
+        "TotalGames": 240,
+        "TotalGoals": 78,
+        "TeamHistory": [
+            {
+                "TeamName": "Brookfield Wanderers",
+                "FromYear": 2015,
+                "ToYear": 2018
+            },
+            {
+                "TeamName": "Hillside Rovers",
+                "FromYear": 2018,
+                "ToYear": 2021
+            },
+            {
+                "TeamName": "Brookfield Wanderers",
+                "FromYear": 2021,
+                "ToYear": 2024
+            }
+        ]
+    },
+    {
+        "Name": "Noah Martinez",
+        "Age": 31,
+        "TotalGames": 310,
+        "TotalGoals": 92,
+        "TeamHistory": [
+            {
+                "TeamName": "Brookfield Wanderers",
+                "FromYear": 2012,
+                "ToYear": 2016
+            },
+            {
+                "TeamName": "Granite City FC",
+                "FromYear": 2016,
+                "ToYear": 2017
+            },
+            {
+                "TeamName": "Eastvale Town",
+                "FromYear": 2017,
+                "ToYear": 2018
+            },
+            {
+                "TeamName": "Granite City FC",
+                "FromYear": 2018,
+                "ToYear": 2019
+            },
+            {
+                "TeamName": "Greenhill Rovers",
+                "FromYear": 2019,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Ethan Roberts",
+        "Age": 25,
+        "TotalGames": 180,
+        "TotalGoals": 56,
+        "TeamHistory": [
+            {
+                "TeamName": "Westhaven United",
+                "FromYear": 2017,
+                "ToYear": 2019
+            },
+            {
+                "TeamName": "Maplewood SC",
+                "FromYear": 2019,
+                "ToYear": 2021
+            },
+            {
+                "TeamName": "Westhaven United",
+                "FromYear": 2022,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Oliver Chen",
+        "Age": 29,
+        "TotalGames": 260,
+        "TotalGoals": 103,
+        "TeamHistory": [
+            {
+                "TeamName": "Maplewood SC",
+                "FromYear": 2014,
+                "ToYear": 2015
+            },
+            {
+                "TeamName": "Silverlake City",
+                "FromYear": 2016,
+                "ToYear": 2017
+            },
+            {
+                "TeamName": "Riverdale FC",
+                "FromYear": 2017,
+                "ToYear": 2020
+            },
+            {
+                "TeamName": "Westhaven United",
+                "FromYear": 2020,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "William Hughes",
+        "Age": 26,
+        "TotalGames": 195,
+        "TotalGoals": 62,
+        "TeamHistory": [
+            {
+                "TeamName": "Maplewood SC",
+                "FromYear": 2016,
+                "ToYear": 2019
+            },
+            {
+                "TeamName": "Granite City FC",
+                "FromYear": 2019,
+                "ToYear": 2022
+            },
+            {
+                "TeamName": "Brookfield Wanderers",
+                "FromYear": 2022,
+                "ToYear": 2023
+            },
+            {
+                "TeamName": "Eastvale Town",
+                "FromYear": 2023,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "James Novak",
+        "Age": 33,
+        "TotalGames": 355,
+        "TotalGoals": 117,
+        "TeamHistory": [
+            {
+                "TeamName": "Portview FC",
+                "FromYear": 2010,
+                "ToYear": 2014
+            },
+            {
+                "TeamName": "Brookfield Wanderers",
+                "FromYear": 2014,
+                "ToYear": 2016
+            },
+            {
+                "TeamName": "Portview FC",
+                "FromYear": 2016,
+                "ToYear": 2017
+            },
+            {
+                "TeamName": "Northbridge United",
+                "FromYear": 2017,
+                "ToYear": 2019
+            },
+            {
+                "TeamName": "Portview FC",
+                "FromYear": 2019,
+                "ToYear": 2022
+            },
+            {
+                "TeamName": "Silverlake City",
+                "FromYear": 2022,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Benjamin Carter",
+        "Age": 30,
+        "TotalGames": 295,
+        "TotalGoals": 88,
+        "TeamHistory": [
+            {
+                "TeamName": "Eastvale Town",
+                "FromYear": 2013,
+                "ToYear": 2015
+            },
+            {
+                "TeamName": "Silverlake City",
+                "FromYear": 2017,
+                "ToYear": 2022
+            },
+            {
+                "TeamName": "Granite City FC",
+                "FromYear": 2022,
+                "ToYear": 2023
+            },
+            {
+                "TeamName": "Greenhill Rovers",
+                "FromYear": 2024,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Lucas Rivera",
+        "Age": 27,
+        "TotalGames": 212,
+        "TotalGoals": 70,
+        "TeamHistory": [
+            {
+                "TeamName": "Northbridge United",
+                "FromYear": 2016,
+                "ToYear": 2017
+            },
+            {
+                "TeamName": "Hillside Rovers",
+                "FromYear": 2017,
+                "ToYear": 2019
+            },
+            {
+                "TeamName": "Silverlake City",
+                "FromYear": 2019,
+                "ToYear": 2021
+            },
+            {
+                "TeamName": "Eastvale Town",
+                "FromYear": 2021,
+                "ToYear": 2022
+            },
+            {
+                "TeamName": "Westhaven United",
+                "FromYear": 2022,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Henry Patel",
+        "Age": 24,
+        "TotalGames": 165,
+        "TotalGoals": 41,
+        "TeamHistory": [
+            {
+                "TeamName": "Westhaven United",
+                "FromYear": 2018,
+                "ToYear": 2020
+            },
+            {
+                "TeamName": "Eastvale Town",
+                "FromYear": 2020,
+                "ToYear": 2023
+            },
+            {
+                "TeamName": "Westhaven United",
+                "FromYear": 2023,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Alexander Kim",
+        "Age": 29,
+        "TotalGames": 250,
+        "TotalGoals": 81,
+        "TeamHistory": [
+            {
+                "TeamName": "Northbridge United",
+                "FromYear": 2015,
+                "ToYear": 2018
+            },
+            {
+                "TeamName": "Portview FC",
+                "FromYear": 2018,
+                "ToYear": 2021
+            },
+            {
+                "TeamName": "Granite City FC",
+                "FromYear": 2021,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Mason Torres",
+        "Age": 32,
+        "TotalGames": 325,
+        "TotalGoals": 101,
+        "TeamHistory": [
+            {
+                "TeamName": "Silverlake City",
+                "FromYear": 2012,
+                "ToYear": 2015
+            },
+            {
+                "TeamName": "Lakeshore FC",
+                "FromYear": 2015,
+                "ToYear": 2019
+            },
+            {
+                "TeamName": "Granite City FC",
+                "FromYear": 2019,
+                "ToYear": 2020
+            },
+            {
+                "TeamName": "Riverdale FC",
+                "FromYear": 2021,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Logan Murphy",
+        "Age": 23,
+        "TotalGames": 142,
+        "TotalGoals": 39,
+        "TeamHistory": [
+            {
+                "TeamName": "Westhaven United",
+                "FromYear": 2019,
+                "ToYear": 2020
+            },
+            {
+                "TeamName": "Greenhill Rovers",
+                "FromYear": 2020,
+                "ToYear": 2021
+            },
+            {
+                "TeamName": "Maplewood SC",
+                "FromYear": 2021,
+                "ToYear": 2024
+            },
+            {
+                "TeamName": "Silverlake City",
+                "FromYear": 2024,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Jacob Fischer",
+        "Age": 34,
+        "TotalGames": 370,
+        "TotalGoals": 122,
+        "TeamHistory": [
+            {
+                "TeamName": "Granite City FC",
+                "FromYear": 2009,
+                "ToYear": 2013
+            },
+            {
+                "TeamName": "Portview FC",
+                "FromYear": 2013,
+                "ToYear": 2017
+            },
+            {
+                "TeamName": "Brookfield Wanderers",
+                "FromYear": 2017,
+                "ToYear": 2021
+            },
+            {
+                "TeamName": "Northbridge United",
+                "FromYear": 2021,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Sebastian Young",
+        "Age": 28,
+        "TotalGames": 241,
+        "TotalGoals": 77,
+        "TeamHistory": [
+            {
+                "TeamName": "Portview FC",
+                "FromYear": 2015,
+                "ToYear": 2018
+            },
+            {
+                "TeamName": "Eastvale Town",
+                "FromYear": 2018,
+                "ToYear": 2022
+            },
+            {
+                "TeamName": "Greenhill Rovers",
+                "FromYear": 2022,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Jack Nguyen",
+        "Age": 26,
+        "TotalGames": 210,
+        "TotalGoals": 58,
+        "TeamHistory": [
+            {
+                "TeamName": "Northbridge United",
+                "FromYear": 2016,
+                "ToYear": 2017
+            },
+            {
+                "TeamName": "Westhaven United",
+                "FromYear": 2017,
+                "ToYear": 2018
+            },
+            {
+                "TeamName": "Greenhill Rovers",
+                "FromYear": 2018,
+                "ToYear": 2019
+            },
+            {
+                "TeamName": "Hillside Rovers",
+                "FromYear": 2019,
+                "ToYear": 2021
+            },
+            {
+                "TeamName": "Lakeshore FC",
+                "FromYear": 2021,
+                "ToYear": 2023
+            },
+            {
+                "TeamName": "Northbridge United",
+                "FromYear": 2023,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Daniel Scott",
+        "Age": 25,
+        "TotalGames": 185,
+        "TotalGoals": 49,
+        "TeamHistory": [
+            {
+                "TeamName": "Maplewood SC",
+                "FromYear": 2017,
+                "ToYear": 2020
+            },
+            {
+                "TeamName": "Silverlake City",
+                "FromYear": 2020,
+                "ToYear": 2023
+            },
+            {
+                "TeamName": "Riverdale FC",
+                "FromYear": 2023,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Matthew Owens",
+        "Age": 30,
+        "TotalGames": 278,
+        "TotalGoals": 84,
+        "TeamHistory": [
+            {
+                "TeamName": "Lakeshore FC",
+                "FromYear": 2013,
+                "ToYear": 2017
+            },
+            {
+                "TeamName": "Eastvale Town",
+                "FromYear": 2017,
+                "ToYear": 2020
+            },
+            {
+                "TeamName": "Brookfield Wanderers",
+                "FromYear": 2020,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Joseph Adams",
+        "Age": 29,
+        "TotalGames": 250,
+        "TotalGoals": 90,
+        "TeamHistory": [
+            {
+                "TeamName": "Brookfield Wanderers",
+                "FromYear": 2015,
+                "ToYear": 2016
+            },
+            {
+                "TeamName": "Greenhill Rovers",
+                "FromYear": 2016,
+                "ToYear": 2018
+            },
+            {
+                "TeamName": "Westhaven United",
+                "FromYear": 2018,
+                "ToYear": 2020
+            },
+            {
+                "TeamName": "Portview FC",
+                "FromYear": 2020,
+                "ToYear": 2022
+            },
+            {
+                "TeamName": "Brookfield Wanderers",
+                "FromYear": 2022,
+                "ToYear": 2023
+            },
+            {
+                "TeamName": "Riverdale FC",
+                "FromYear": 2023,
+                "ToYear": 2024
+            },
+            {
+                "TeamName": "Silverlake City",
+                "FromYear": 2024,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Andrew Lopez",
+        "Age": 27,
+        "TotalGames": 215,
+        "TotalGoals": 65,
+        "TeamHistory": [
+            {
+                "TeamName": "Northbridge United",
+                "FromYear": 2016,
+                "ToYear": 2019
+            },
+            {
+                "TeamName": "Riverdale FC",
+                "FromYear": 2019,
+                "ToYear": 2022
+            },
+            {
+                "TeamName": "Portview FC",
+                "FromYear": 2022,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Elijah Brooks",
+        "Age": 31,
+        "TotalGames": 312,
+        "TotalGoals": 94,
+        "TeamHistory": [
+            {
+                "TeamName": "Eastvale Town",
+                "FromYear": 2012,
+                "ToYear": 2016
+            },
+            {
+                "TeamName": "Granite City FC",
+                "FromYear": 2016,
+                "ToYear": 2020
+            },
+            {
+                "TeamName": "Eastvale Town",
+                "FromYear": 2020,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Carter Wilson",
+        "Age": 28,
+        "TotalGames": 240,
+        "TotalGoals": 73,
+        "TeamHistory": [
+            {
+                "TeamName": "Maplewood SC",
+                "FromYear": 2015,
+                "ToYear": 2018
+            },
+            {
+                "TeamName": "Eastvale Town",
+                "FromYear": 2018,
+                "ToYear": 2022
+            },
+            {
+                "TeamName": "Portview FC",
+                "FromYear": 2022,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Samuel Diaz",
+        "Age": 26,
+        "TotalGames": 200,
+        "TotalGoals": 59,
+        "TeamHistory": [
+            {
+                "TeamName": "Maplewood SC",
+                "FromYear": 2016,
+                "ToYear": 2018
+            },
+            {
+                "TeamName": "Northbridge United",
+                "FromYear": 2019,
+                "ToYear": 2020
+            },
+            {
+                "TeamName": "Lakeshore FC",
+                "FromYear": 2021,
+                "ToYear": 2022
+            },
+            {
+                "TeamName": "Westhaven United",
+                "FromYear": 2022,
+                "ToYear": 2024
+            },
+            {
+                "TeamName": "Silverlake City",
+                "FromYear": 2024,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Owen Reed",
+        "Age": 24,
+        "TotalGames": 155,
+        "TotalGoals": 46,
+        "TeamHistory": [
+            {
+                "TeamName": "Riverdale FC",
+                "FromYear": 2018,
+                "ToYear": 2021
+            },
+            {
+                "TeamName": "Silverlake City",
+                "FromYear": 2021,
+                "ToYear": 2024
+            },
+            {
+                "TeamName": "Lakeshore FC",
+                "FromYear": 2024,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Luke Morgan",
+        "Age": 27,
+        "TotalGames": 225,
+        "TotalGoals": 69,
+        "TeamHistory": [
+            {
+                "TeamName": "Hillside Rovers",
+                "FromYear": 2016,
+                "ToYear": 2019
+            },
+            {
+                "TeamName": "Brookfield Wanderers",
+                "FromYear": 2019,
+                "ToYear": 2022
+            },
+            {
+                "TeamName": "Northbridge United",
+                "FromYear": 2022,
+                "ToYear": 2025
+            }
+        ]
+    },
+    {
+        "Name": "Dylan Perez",
+        "Age": 29,
+        "TotalGames": 248,
+        "TotalGoals": 80,
+        "TeamHistory": [
+            {
+                "TeamName": "Riverdale FC",
+                "FromYear": 2015,
+                "ToYear": 2018
+            },
+            {
+                "TeamName": "Eastvale Town",
+                "FromYear": 2018,
+                "ToYear": 2020
+            },
+            {
+                "TeamName": "Portview FC",
+                "FromYear": 2020,
+                "ToYear": 2021
+            },
+            {
+                "TeamName": "Westhaven United",
+                "FromYear": 2021,
+                "ToYear": 2022
+            },
+            {
+                "TeamName": "Maplewood SC",
+                "FromYear": 2022,
+                "ToYear": 2025
+            }
+        ]
+    }
+]
